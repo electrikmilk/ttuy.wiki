@@ -25,4 +25,4 @@ var message = "Unable to do something!"
 Failf("%s", message)
 ```
 
-![Output](https://user-images.githubusercontent.com/4368524/192121505-4e73e8ee-164b-4170-83a0-f1acd81c30b2.png)
+![Output](https://user-images.githubusercontent.com/4368524/192121525-f13d53c1-3618-435d-8489-bd5862dfdda2.png)
