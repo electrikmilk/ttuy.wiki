@@ -1,8 +1,8 @@
 ```go
 // Success
-Success("FYI!")
+Success("Done!")
 
-var success = "FYI!"
+var success = "Done!"
 Successf("%s", success)
 
 // Info
