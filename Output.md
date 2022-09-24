@@ -24,3 +24,5 @@ FailErr("Label", err)
 var message = "Unable to do something!"
 Failf("%s", message)
 ```
+
+![Output](https://user-images.githubusercontent.com/4368524/192121505-4e73e8ee-164b-4170-83a0-f1acd81c30b2.png)
