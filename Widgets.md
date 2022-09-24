@@ -104,4 +104,4 @@ Print contents of file, some ASCII art for example...
 ttuy.File("logo.txt")
 ```
 
-![Screen Shot 2022-09-24 at 12 22 48](https://user-images.githubusercontent.com/4368524/192108479-306d0f11-b3f9-406b-86e6-e7ce4fde66f2.png)
+![File](https://user-images.githubusercontent.com/4368524/192108479-306d0f11-b3f9-406b-86e6-e7ce4fde66f2.png)
