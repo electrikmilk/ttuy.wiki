@@ -89,7 +89,7 @@ for i := 0; i <= 100; i++ {
 }
 ```
 
-![ProgressBar](https://user-images.githubusercontent.com/4368524/192672977-e66d0fad-e73f-4f08-94b1-a7989d47625f.gif)
+![ProgressBar](https://user-images.githubusercontent.com/4368524/192673338-dbe6de5e-7225-4456-9a86-27bdd2702a33.gif)
 
 ## Spinner
 
