@@ -22,7 +22,11 @@ if ttuy.Prompt("Install Program? This will take up 586kb.") {
 ## Yes/No Prompt
 
 ```go
-ttuy.YesNo("Are you sure?")
+if ttuy.YesNo("Are you sure?") {
+	fmt.Println("Installing...")
+} else {
+	fmt.Println("Installation Canceled.")
+}
 ```
 
 ![YesNo](https://user-images.githubusercontent.com/4368524/192075315-f9b87357-94da-4fb5-9184-e292ae941b9d.png)
