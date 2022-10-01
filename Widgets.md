@@ -72,6 +72,27 @@ ttuy.Table(headers, rows)
 
 ![Table](https://user-images.githubusercontent.com/4368524/192122215-eaef5af4-e08f-49c3-a401-9c515655dc34.png)
 
+## Grid
+
+```go
+var alphabet = strings.Split("abcdefghijklmnopqrstuvwxyz", "")
+var rows []Row
+for i := 0; i < 10; i++ {
+	var rowRows []string
+	for c := 1; c < 5; c++ {
+		var cellContent string
+		for w := 0; w < 26; w++ {
+			cellContent += alphabet[w]
+		}
+		rowRows = append(rowRows, cellContent)
+	}
+	rows = append(rows, Row{columns: rowRows})
+}
+Grid(rows)
+```
+
+![Grid](https://user-images.githubusercontent.com/4368524/193421608-71051c8d-8f77-4cd8-b1c6-ff685d41b46b.png)
+
 ## Viewport
 
 ```go
