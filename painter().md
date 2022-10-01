@@ -10,6 +10,7 @@ painter(func() (template string) {
     var text = "Text"
     if text != lastText {
         template = text
+        lastText = template
     } else {
         template = lastText
     }
