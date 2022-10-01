@@ -76,7 +76,7 @@ ttuy.Table(headers, rows)
 
 ```go
 var alphabet = strings.Split("abcdefghijklmnopqrstuvwxyz", "")
-var rows []Row
+var rows []ttuy.Row
 for i := 0; i < 10; i++ {
 	var rowRows []string
 	for c := 1; c < 5; c++ {
@@ -86,9 +86,9 @@ for i := 0; i < 10; i++ {
 		}
 		rowRows = append(rowRows, cellContent)
 	}
-	rows = append(rows, Row{columns: rowRows})
+	rows = append(rows, ttuy.Row{columns: rowRows})
 }
-Grid(rows)
+ttuy.Grid(rows)
 ```
 
 ![Grid](https://user-images.githubusercontent.com/4368524/193421608-71051c8d-8f77-4cd8-b1c6-ff685d41b46b.png)
