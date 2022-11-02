@@ -1,28 +1,28 @@
 ```go
 // Success
-Success("Done!")
+ttuy.Success("Done!")
 
 var success = "Done!"
-Successf("%s", success)
+ttuy.Successf("%s", success)
 
 // Info
-Info("FYI!")
+ttuy.Info("FYI!")
 var info = "FYI!"
-Infof("%s", info)
+ttuy.Infof("%s", info)
 
 // Warning
-Warn("Unable to do something!")
+ttuy.Warn("Unable to do something!")
 var warning = "Unable to do something!"
-Warnf("%s", warning)
+ttuy.Warnf("%s", warning)
 
 // Error
-Fail("Unable to do something!")
+ttuy.Fail("Unable to do something!")
 
 var _, err = os.ReadDir("doesntExist")
-FailErr("Label", err)
+ttuy.FailErr("Label", err)
 
 var message = "Unable to do something!"
-Failf("%s", message)
+ttuy.Failf("%s", message)
 ```
 
 ![Output](https://user-images.githubusercontent.com/4368524/192121525-f13d53c1-3618-435d-8489-bd5862dfdda2.png)
