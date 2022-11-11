@@ -105,6 +105,14 @@ ttuy.Viewport(fileContents)
 
 ![Viewport](https://user-images.githubusercontent.com/4368524/192436746-c354968e-0094-4ca9-8f3c-2e0dbb4fc11b.gif)
 
+## Segmented
+
+Displays numbers like a segmented display, takes a string. Allows for numbers 0-9 and colons.
+
+```go
+ttuy.Segmented("20:00")
+```
+
 ## Progress Bar
 
 ```go
