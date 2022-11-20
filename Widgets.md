@@ -113,6 +113,8 @@ Displays numbers like a segmented display, takes a string. Allows for numbers 0-
 ttuy.Segmented("20:00")
 ```
 
+![Segmented](https://i.imgur.com/l1xM8VL.png)
+
 ## Progress Bar
 
 ```go
