@@ -105,16 +105,6 @@ ttuy.Viewport(fileContents)
 
 ![Viewport](https://user-images.githubusercontent.com/4368524/192436746-c354968e-0094-4ca9-8f3c-2e0dbb4fc11b.gif)
 
-## Segmented
-
-Displays numbers like a segmented display, takes a string. Allows for numbers 0-9 and colons.
-
-```go
-ttuy.Segmented("20:00")
-```
-
-![Segmented](https://i.imgur.com/l1xM8VL.png)
-
 ## Progress Bar
 
 ```go
@@ -125,6 +115,16 @@ for i := 0; i <= 100; i++ {
 ```
 
 ![ProgressBar](https://user-images.githubusercontent.com/4368524/192673338-dbe6de5e-7225-4456-9a86-27bdd2702a33.gif)
+
+## Segmented
+
+Displays numbers like a segmented display, takes a string. Allows for numbers 0-9 and colons.
+
+```go
+ttuy.Segmented("20:00")
+```
+
+![Segmented](https://i.imgur.com/l1xM8VL.png)
 
 ## Spinner
 
