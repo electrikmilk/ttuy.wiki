@@ -21,6 +21,6 @@ Painter(func() (template string) {
 
 It continues printing and updating the content to the screen until `StopPainting()` is called.
 
-It is currently used by [`Menu()`](https://github.com/electrikmilk/ttuy/blob/main/menu.go), [`Viewport()`](https://github.com/electrikmilk/ttuy/blob/main/viewport.go), and [`Prompt()`](https://github.com/electrikmilk/ttuy/blob/main/prompt.go).
+It is currently used by [`Menu()`](https://github.com/electrikmilk/ttuy/blob/main/menu.go), [`Viewport()`](https://github.com/electrikmilk/ttuy/blob/main/viewport.go), [`Prompt()`](https://github.com/electrikmilk/ttuy/blob/main/prompt.go) and more.
 
 Read [`painter.go`](https://github.com/electrikmilk/ttuy/blob/main/painter.go) to learn more.
