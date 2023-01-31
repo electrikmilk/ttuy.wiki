@@ -30,7 +30,7 @@ Move to the previous line `lines` number of times.
 
 ---
 
-### `lineFeed()`
+### `LineFeed()`
 
 A line feed moves to the next line once and scrolls up once.
 
