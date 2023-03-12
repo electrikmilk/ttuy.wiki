@@ -41,6 +41,8 @@ ttuy.Failf("%s", message)
 
 ### Banners
 
+Both banners are the width of the terminal window.
+
 `Banner(message)` returns a banner around `message` made of # signs.
 
 ```go
