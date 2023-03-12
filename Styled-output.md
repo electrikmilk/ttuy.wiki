@@ -8,6 +8,8 @@ ttuy.Style("Text", ttuy.Bold, ttuy.Green) // returns string
 
 ## Pre-styled output
 
+![Output](https://user-images.githubusercontent.com/4368524/192121525-f13d53c1-3618-435d-8489-bd5862dfdda2.png)
+
 ### Success message
 ```go
 // Success
@@ -44,8 +46,6 @@ ttuy.FailErr("Label", err)
 var message = "Unable to do something!"
 ttuy.Failf("%s", message)
 ```
-
-![Output](https://user-images.githubusercontent.com/4368524/192121525-f13d53c1-3618-435d-8489-bd5862dfdda2.png)
 
 ## Banners
 
