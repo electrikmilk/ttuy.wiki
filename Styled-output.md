@@ -35,7 +35,7 @@ var warning = "Unable to do something!"
 ttuy.Warnf("%s", warning)
 ```
 
-### Error messages
+### Error message
 ```go
 // Error
 ttuy.Fail("Unable to do something!")
