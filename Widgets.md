@@ -31,14 +31,6 @@ if ttuy.YesNo("Are you sure?") {
 
 ![YesNo](https://user-images.githubusercontent.com/4368524/192075315-f9b87357-94da-4fb5-9184-e292ae941b9d.png)
 
-## Styled Output
-
-```go
-ttuy.Style("Text", ttuy.Bold, ttuy.Green) // returns string
-```
-
-<img width="240" alt="Screen Shot 2022-09-23 at 14 06 15" src="https://user-images.githubusercontent.com/4368524/192031417-28a22355-fc20-49eb-913a-dcb90155ff07.png">
-
 ## Menu
 
 ``` go
