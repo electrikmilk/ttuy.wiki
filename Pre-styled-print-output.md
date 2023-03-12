@@ -39,9 +39,7 @@ ttuy.Failf("%s", message)
 
 ---
 
-### Banners
-
-Both banners are the width of the terminal window.
+### Banner
 
 `Banner(message)` returns a banner around `message` made of # signs.
 
@@ -61,3 +59,4 @@ BigBanner("Title")
 
 <img width="771" alt="Screenshot 2023-03-11 at 23 12 13" src="https://user-images.githubusercontent.com/4368524/224523916-f47c5c8f-7e16-47f1-bd79-6b0c04e3b697.png">
 
+Both banners are the width of the terminal window.
