@@ -146,12 +146,3 @@ ttuy.TypewriterTimed("Typed out at duration...", 1000)
 ```
 
 ![TypewriterTimed](https://user-images.githubusercontent.com/4368524/192031989-fbb7b350-ddf0-4c84-897e-630e91e292df.gif)
-
-## File
-
-Print contents of file, some ASCII art for example...
-```go
-ttuy.File("logo.txt")
-```
-
-![File](https://user-images.githubusercontent.com/4368524/192108479-306d0f11-b3f9-406b-86e6-e7ce4fde66f2.png)
