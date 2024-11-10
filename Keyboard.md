@@ -1,3 +1,5 @@
+## Bind Keys
+
 To bind keys, ttuy uses [`github.com/eiannone/keyboard`](https://github.com/eiannone/keyboard), then the binding details with the struct.
 
 ```go
@@ -25,8 +27,18 @@ BindKey(keyboard.KeyCtrlC, KeyBinding{
 })
 ```
 
-To list keybindings, use `Hotkeys()`
+## List Key Binds
+
+To list keybindings, use `Hotkeys()`.
 
 ```go
 Hotkeys(separator srtring)
+```
+
+This returns a styled string of the registered keybinds.
+
+#### Example:
+
+```go
+^C Exit • ^Q Toggle highlight
 ```
