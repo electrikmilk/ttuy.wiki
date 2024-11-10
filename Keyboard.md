@@ -7,10 +7,16 @@ BindKey(key keyboard.Key, binding KeyBinding)
 ```
 
 ```go
+// KeyBinding describes a key binding to an action.
 type KeyBinding struct {
+	// Description of what the handler will do.
 	descriptor string
-	keyString  string
-	handler    func()
+
+	// Representation of key (e.g. ^C).
+	keyString string
+
+	// Called when the key is pressed.
+	handler func()
 }
 ```
 
@@ -27,15 +33,15 @@ BindKey(keyboard.KeyCtrlC, KeyBinding{
 })
 ```
 
-## List Key Binds
+## Print Key Bindings
 
-To list keybindings, use `Hotkeys()`.
+To list keybindings, use `PrintKeyBindings()`.
 
 ```go
-Hotkeys(separator srtring)
+PrintKeyBindings(separator string)
 ```
 
-This returns a styled string of the registered keybinds.
+This returns a styled string of the registered key bindings.
 
 ### Example
 
