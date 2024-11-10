@@ -37,7 +37,7 @@ Hotkeys(separator srtring)
 
 This returns a styled string of the registered keybinds.
 
-#### Example:
+### Example
 
 ```go
 ^C Exit • ^Q Toggle highlight
